@@ -7,3 +7,10 @@ Proyek latihan praktikum Git.
 python kalkulator.py
 
 Dibuat oleh: Alfira Yunita Syam
+
+\## Fitur
+
+
+
+\- Penjumlahan dan pengurangan
+
