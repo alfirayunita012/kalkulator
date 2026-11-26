@@ -1,2 +1,0 @@
-Ini adalah file latihan untuk praktikum Git.
-File ini akan dihapus menggunakan perintah git rm.
