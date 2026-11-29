@@ -14,3 +14,9 @@ Dibuat oleh: Alfira Yunita Syam
 
 \- Penjumlahan dan pengurangan
 
+
+
+\## Pembaruan Versi 1.0.1
+
+Penambahan catatan pembaruan proyek kalkulator.
+
