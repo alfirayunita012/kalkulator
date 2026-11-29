@@ -22,3 +22,7 @@ Penambahan catatan pembaruan proyek kalkulator.
 
 \- Perpangkatan
 
+\## Deskripsi Proyek
+
+Kalkulator sederhana berbasis Python untuk operasi matematika dasar.
+
